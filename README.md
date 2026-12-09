@@ -83,10 +83,10 @@
 
 | مرورگر | نشانی |
 | :--- | :--- |
-| Google Chrome | `chrome://extensions` |
-| Microsoft Edge | `edge://extensions` |
-| Opera | `opera://extensions` |
-| Brave | `brave://extensions` |
+| Google Chrome | `بزودی منتشر میشود` |
+| Microsoft Edge | `بزودی منتشر میشود` |
+| Opera | `بزودی منتشر میشود` |
+| Brave | `بزودی منتشر میشود` |
 
 ### ۳. فعال کردن Developer mode
 

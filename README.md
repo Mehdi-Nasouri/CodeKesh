@@ -1,5 +1,5 @@
 ::: {align="center"}
-`<img src="assets/cat-mascot.png" alt="مسکات گربه کُدکش" width="150" />`{=html}
+<img src="assets/cat-mascot.png" alt="مسکات گربه کُدکش" width="150" />{=html}
 
 \# کُدکش \| CodeKesh
 
@@ -12,10 +12,10 @@
 نسخه](https://github.com/Mehdi-Nasouri/CodeKesh/releases/latest) ·
 [گزارش مشکل](https://github.com/Mehdi-Nasouri/CodeKesh/issues)
 
-`<a href="https://github.com/Mehdi-Nasouri/CodeKesh/releases">`{=html}`<img src="https://img.shields.io/github/v/release/Mehdi-Nasouri/CodeKesh?style=flat-square&label=نسخه" alt="Latest release" />`{=html}`</a>`{=html}
-`<a href="https://github.com/Mehdi-Nasouri/CodeKesh">`{=html}`<img src="https://img.shields.io/github/stars/Mehdi-Nasouri/CodeKesh?style=flat-square" alt="GitHub stars" />`{=html}`</a>`{=html}
-`<img src="https://img.shields.io/badge/Manifest-V3-2563eb?style=flat-square" alt="Manifest V3" />`{=html}
-`<a href="https://www.coffeebede.com/mehdinasouri">`{=html}`<img src="https://img.shields.io/badge/حمایت-از_پروژه-fb7185?style=flat-square" alt="حمایت از پروژه" />`{=html}`</a>`{=html}
+<a href="https://github.com/Mehdi-Nasouri/CodeKesh/releases">`{=html}`<img src="https://img.shields.io/github/v/release/Mehdi-Nasouri/CodeKesh?style=flat-square&label=نسخه" alt="Latest release" />{=html}`</a>{=html}
+<a href="https://github.com/Mehdi-Nasouri/CodeKesh">`{=html}`<img src="https://img.shields.io/github/stars/Mehdi-Nasouri/CodeKesh?style=flat-square" alt="GitHub stars" />`{=html}`</a>`{=html}
+<img src="https://img.shields.io/badge/Manifest-V3-2563eb?style=flat-square" alt="Manifest V3" />{=html}
+<a href="https://www.coffeebede.com/mehdinasouri">{=html}<img src="https://img.shields.io/badge/حمایت-از_پروژه-fb7185?style=flat-square" alt="حمایت از پروژه" />{=html}`</a>{=html}
 :::
 
 ------------------------------------------------------------------------

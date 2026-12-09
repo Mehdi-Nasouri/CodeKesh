@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/cat-mascot.png" alt="کُدکش - دستیار ورود خودکار به آموزشیار" width="180" />
+  <img src="docs/assets/cat-mascot.png" alt="کُدکش - دستیار ورود خودکار به آموزشیار" width="180" />
 
   <h1>کُدکش (CodeKesh)</h1>
 

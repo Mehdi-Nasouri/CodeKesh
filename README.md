@@ -188,7 +188,7 @@ CodeKesh/
 اگر کُدکش برایتان مفید بوده، می‌توانید با دادن یک ستاره به مخزن یا حمایت مالی از ادامه توسعه آن پشتیبانی کنید:
 
 - [ستاره دادن به مخزن در GitHub](https://github.com/Mehdi-Nasouri/CodeKesh)
-- [حمایت از طریق کوفی‌بده (Coffeebede)](https://www.coffeebede.com/mehdinasouri)
+- [حمایت از طریق کافی‌بده (Coffeebede)](https://www.coffeebede.com/mehdinasouri)
 
 ---
 

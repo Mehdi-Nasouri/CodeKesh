@@ -9,14 +9,14 @@
 
   <p>
     <a href="https://mehdi-nasouri.github.io/CodeKesh/">
-      <img src="https://img.shields.io/badge/%D9%88%D8%A8%E2%80%8C%D8%B3%D8%A7%DB%8C%D8%AA-%DA%A9%D9%8F%D8%AF%DA%A9%D8%B4-5246e5?style=for-the-badge" alt="وب‌سایت کُدکش" />
+      <img src="https://img.shields.io/badge/Website-CodeKesh-5246e5?style=for-the-badge" alt="CodeKesh Website" />
     </a>
     <a href="https://github.com/Mehdi-Nasouri/CodeKesh/releases">
-      <img src="https://img.shields.io/badge/%D9%86%D8%B3%D8%AE%D9%87-1.0.0-16a34a?style=for-the-badge" alt="نسخه 1.0.0" />
+      <img src="https://img.shields.io/badge/Version-1.0.0-16a34a?style=for-the-badge" alt="Version 1.0.0" />
     </a>
     <img src="https://img.shields.io/badge/Manifest-V3-2563eb?style=for-the-badge" alt="Manifest V3" />
     <a href="https://www.coffeebede.com/mehdinasouri">
-      <img src="https://img.shields.io/badge/%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%AF%D9%88%D9%86%DB%8C%D8%AA-fb7185?style=for-the-badge" alt="حمایت از کُدکش" />
+      <img src="https://img.shields.io/badge/Support-Donate-fb7185?style=for-the-badge" alt="Support CodeKesh" />
     </a>
   </p>
 
@@ -110,7 +110,7 @@ CodeKesh/
 اگر **کُدکش** در روزهای انتخاب واحد به کارتان آمد و برایتان مفید بود، می‌توانید با دادن یک ستاره (Star) به مخزن یا از طریق لینک زیر از توسعه آن حمایت کنید:
 
 <a href="https://www.coffeebede.com/mehdinasouri">
-  <img src="https://img.shields.io/badge/%D8%AD%D9%85%D8%A7%DB%8C%D8%AA%20%D9%85%D8%A7%D9%84%DB%8C-%DA%A9%D9%88%D9%81%DB%8C%E2%80%8C%D8%A8%D8%AF%D9%87-fb7185?style=for-the-badge" alt="حمایت از کُدکش در کوفی‌بده" />
+  <img src="https://img.shields.io/badge/Support%20Me-Coffeebede-fb7185?style=for-the-badge" alt="Support on Coffeebede" />
 </a>
 
 ---
